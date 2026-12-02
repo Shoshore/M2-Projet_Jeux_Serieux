@@ -16,4 +16,4 @@ Link itch.io : https://wakelesstie.itch.io/a-pme-story
 Password : 4_PM3_ST0ry_Pr0j3ct!
 
 ## Result
-![](./pme_stoie.gif)
+![](./pme_storie.gif)
